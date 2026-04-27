@@ -1,0 +1,9 @@
+        <h1>This is home page</h1><br>
+        <p><em>This is a em tag which makes the alphabate italic</em></p><br>
+        <p><strong>
+            this is another paragraph with another tag that makes every thing in bold
+        </strong></p><br>
+        <p>
+            click the button to go to main page 
+            <button><a href="index.html">Go to main page</a></button>
+        </p>

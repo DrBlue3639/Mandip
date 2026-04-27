@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My personal Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body style="background-color: black;">
+<div id="header" style="width: 100;
+  height: 100vh;
+  background-image: url(img/background\ picMandip.png);">
+    <div class="container">
+        <nav>
+            <img src="img/logo.png" class="logo" width="100", height="50">
+            <ul>
+                <li><a href="home.html">home</a><br>
+                <li><a href="about.html">about</a></li>
+                <li><a href="https://www.facebook.com">contact</a></li>
+                <li><a href="mivU.html">GtaV</a></li>
+            </ul>
+        </nav>
+            <div class="header-text">
+                <p>Morna Laxa</p>
+                <h1>Hello,<br>I'm Mandip Tiwari</h1>
+            </div>
+    </div>
+</div>
+<!-- -----------------------about------------------ -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="img/DartDeep.png", width="100%" height="100%">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About this guy</h1>
+                <p>CHOOR paila ta thikai thyo kere kt le garda bigriyo, kun din ma ni morxu sangai
+                </p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('Hobbies')">Hobbies</p>
+                </div>
+                <div class="tab-contants active-tab" id="Hobbies">
+                    <ul>
+                        <li><span>Guitarist</span><br>wish u were here</li>
+                        <li><span>another </span><br>lekhna jhyau la</li>
+                        <li><span>another</span><br>same</li>
+
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <h1 class="sub-title">My Shots</h1>
+    <p><h2>These are some of the shots I took :) </h2> </p>
+    <div class="shot-list">
+        <div class="shot">
+            <img src="img/ManDeep.jpg">
+        </div>
+        <div class="shot">
+            <img src="img/background picMandip.png">
+        </div>
+        <div class="shot">
+            <img src="img/ManDeep.jpg">
+        </div>
+    </div>
+</div>
+<!-- -----------------------contact------------------ -->
+<div id="contact">
+    <div class="containtr">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fas fa-paper-plane"></i> sudipme30@gmail.com</p><br>
+                <p><i class="fas fa-phone-square-alt"></i> 9862859130</p><br>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/suii3639"><i class="fab fa-Facebook"></i></a>
+                    <a href="https://instagram.com/dblue3639?igshid=NGVhN2U2NjQ0Yg=="><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required><br>
+                    <input type="email" name="email" placeholder="Your email" required><br>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea><br>
+                    <br><button type="submit" class="btn btn2" >Submit</button><br><br><br><br><br>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
